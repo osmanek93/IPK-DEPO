@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T17:47:52.497038Z",
+  "updated": "2026-12-17T18:40:06.160927Z",
   "apps": [
     {
       "id": "com.iptvnator.tv.prototype",
       "title": "IPTVnator TV",
       "version": "0.1.25",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/9f0bbf3bad471c0926457a17b443979762847234/com.iptvnator.tv.prototype_0.1.25_all.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/cb65c403c177023a4d2422d12370dd3be4988a9d/com.iptvnator.tv.prototype_0.1.25_all.ipk",
       "sha256": "e5dbf34f104d53b53e27b6f891079c71aecfb271d830d422f7a50adf6ce2bb2e",
       "size": 115446,
       "description": "",
@@ -14,10 +14,10 @@
     {
       "id": "com.manos.player",
       "title": "ManOs Player",
-      "version": "1.7.7",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/9f0bbf3bad471c0926457a17b443979762847234/com.manos.player_1.7.7_all.ipk",
-      "sha256": "cb508fc9753d234efb1f0990c24a9303ab41e4d6ad46d04ba198f0f30ce42d00",
-      "size": 337994,
+      "version": "1.8.0",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/cb65c403c177023a4d2422d12370dd3be4988a9d/manos-player.ipk",
+      "sha256": "15372983435e66b94f9d6cc8109c431dc4235423302a85d24751a950225e82a5",
+      "size": 334648,
       "description": "",
       "changelog": ""
     }
