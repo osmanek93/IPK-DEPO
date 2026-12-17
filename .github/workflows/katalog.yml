@@ -1,9 +1,14 @@
-# Bu dosyayı IPK'larını yüklediğin GitHub deposuna koy:  .github/workflows/katalog.yml
-# Depoya yeni bir Release (içine .ipk dosyası) yayınladığında apps.json otomatik güncellenir.
-# Uygulama bu apps.json'u okur; yeni sürüm gelince markette "Güncelle" çıkar.
+# Bu dosyayı IPK deposunda şu yola koy:  .github/workflows/katalog.yml
+# apps.json'u iki kaynaktan üretir:
+#   1) Depodaki .ipk dosyaları (web arayüzünden yüklediğin dosyalar, hangi klasörde olursa olsun)
+#   2) Release'lere eklenen .ipk dosyaları
+# Uygulama bu apps.json'u okur; sürüm yükselince markette "Güncelle" çıkar.
 name: Katalog güncelle
 
 on:
+  push:
+    paths:
+      - '**.ipk'
   release:
     types: [published, edited, deleted]
   workflow_dispatch:
@@ -23,10 +28,11 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           python3 - <<'PY'
-          import os, io, re, json, hashlib, tarfile, datetime, urllib.request
+          import os, io, re, json, hashlib, tarfile, datetime, subprocess, urllib.request, urllib.parse
 
           repo = os.environ["REPO"]
           token = os.environ["GH_TOKEN"]
+          commit = subprocess.check_output(["git", "rev-parse", "HEAD"]).decode().strip()
 
           def api(url):
               r = urllib.request.Request(url, headers={
@@ -66,13 +72,51 @@ jobs:
               nums = [int(x) for x in re.findall(r"\d+", v.split("-")[0])]
               return nums + [0] * (8 - len(nums))
 
+          def make_entry(fname, data, url, body):
+              info = read_info(data) or {}
+              app_id = info.get("id")
+              ver = info.get("version")
+              if not app_id or not ver:
+                  m = re.match(r"^(.+?)_(\d+(?:\.\d+)*)_", fname)
+                  if not m:
+                      print("atlandı (id/sürüm bulunamadı):", fname)
+                      return None
+                  app_id, ver = m.group(1), m.group(2)
+              return {
+                  "id": app_id,
+                  "title": info.get("title") or app_id,
+                  "version": ver,
+                  "ipk": url,
+                  "sha256": hashlib.sha256(data).hexdigest(),
+                  "size": len(data),
+                  "description": info.get("appDescription") or "",
+                  "changelog": (body or "").strip()[:500],
+              }
+
+          # --- 1) Depodaki .ipk dosyaları (commit'e sabitlenmiş indirme adresi: önbellek sorunu olmaz) ---
+          repo_entries = []
+          for root, dirs, files in os.walk("."):
+              dirs[:] = [d for d in dirs if d not in (".git", ".github")]
+              for fn in files:
+                  if not fn.lower().endswith(".ipk"):
+                      continue
+                  path = os.path.relpath(os.path.join(root, fn), ".").replace(os.sep, "/")
+                  with open(path, "rb") as fh:
+                      data = fh.read()
+                  url = "https://raw.githubusercontent.com/%s/%s/%s" % (repo, commit, urllib.parse.quote(path))
+                  e = make_entry(fn, data, url, "")
+                  if e:
+                      repo_entries.append(e)
+                      print("depo dosyası:", path, "->", e["id"], e["version"])
+
+          # --- 2) Release'lerdeki .ipk dosyaları ---
           try:
               seen_old = json.load(open("apps.json", encoding="utf-8")).get("seen", {})
           except Exception:
               seen_old = {}
 
-          releases = api("https://api.github.com/repos/%s/releases?per_page=100" % repo)
           seen = {}
+          releases = api("https://api.github.com/repos/%s/releases?per_page=100" % repo)
           for rel in releases:
               if rel.get("draft") or rel.get("prerelease"):
                   continue
@@ -83,29 +127,13 @@ jobs:
                   if url in seen_old:
                       seen[url] = seen_old[url]
                       continue
-                  data = download(url)
-                  info = read_info(data) or {}
-                  app_id = info.get("id")
-                  ver = info.get("version")
-                  if not app_id or not ver:
-                      m = re.match(r"^(.+?)_(\d+(?:\.\d+)*)_", a["name"])
-                      if not m:
-                          print("atlandı (id/sürüm bulunamadı):", a["name"])
-                          continue
-                      app_id, ver = m.group(1), m.group(2)
-                  seen[url] = {
-                      "id": app_id,
-                      "title": info.get("title") or app_id,
-                      "version": ver,
-                      "ipk": url,
-                      "sha256": hashlib.sha256(data).hexdigest(),
-                      "size": len(data),
-                      "description": info.get("appDescription") or "",
-                      "changelog": (rel.get("body") or "").strip()[:500],
-                  }
+                  e = make_entry(a["name"], download(url), url, rel.get("body"))
+                  if e:
+                      seen[url] = e
+                      print("release dosyası:", a["name"], "->", e["id"], e["version"])
 
           best = {}
-          for e in seen.values():
+          for e in list(seen.values()) + repo_entries:
               old = best.get(e["id"])
               if old is None or vkey(e["version"]) > vkey(old["version"]):
                   best[e["id"]] = e
