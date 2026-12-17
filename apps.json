@@ -1,5 +1,16 @@
 {
-  "updated": "2026-12-16T11:27:49.312752Z",
-  "apps": [],
+  "updated": "2026-12-17T09:55:17.495348Z",
+  "apps": [
+    {
+      "id": "com.manos.player",
+      "title": "ManOs Player",
+      "version": "1.7.7",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/406e5b27d1fee604aefe3bd2e585255c8963a89a/com.manos.player_1.7.7_all.ipk",
+      "sha256": "cb508fc9753d234efb1f0990c24a9303ab41e4d6ad46d04ba198f0f30ce42d00",
+      "size": 337994,
+      "description": "",
+      "changelog": ""
+    }
+  ],
   "seen": {}
 }
