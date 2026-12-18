@@ -1,21 +1,11 @@
 {
-  "updated": "2026-12-18T15:35:01.008118Z",
+  "updated": "2026-12-18T20:14:14.272746Z",
   "apps": [
-    {
-      "id": "com.user.coneplayer",
-      "title": "Cone Player",
-      "version": "1.0.1",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/632d833292c35d3da3c16a5220db63b6fdf40453/ManOs-tv.ipk",
-      "sha256": "4764f33149f4cda84377233290ed9860c1d84976968911fff0a1831a924e9b6e",
-      "size": 14886,
-      "description": "",
-      "changelog": ""
-    },
     {
       "id": "com.iptvnator.tv.prototype",
       "title": "IPTVnator TV",
       "version": "0.1.25",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/632d833292c35d3da3c16a5220db63b6fdf40453/com.iptvnator.tv.prototype_0.1.25_all.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/499d613f9a91865e8c41ec305e2f2d56e1b40193/com.iptvnator.tv.prototype_0.1.25_all.ipk",
       "sha256": "e5dbf34f104d53b53e27b6f891079c71aecfb271d830d422f7a50adf6ce2bb2e",
       "size": 115446,
       "description": "",
