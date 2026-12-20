@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T15:44:34.133544Z",
+  "updated": "2026-12-20T15:45:32.326341Z",
   "apps": [
     {
       "id": "com.iptvnator.tv.prototype",
       "title": "IPTVnator TV",
       "version": "0.1.25",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/e621734ae64c1a479ad87f754b3106e4eb717b2b/com.iptvnator.tv.prototype_0.1.25_all.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/11c0e43160841f1cfcf5fe743afe8af09ebe4263/com.iptvnator.tv.prototype_0.1.25_all.ipk",
       "sha256": "e5dbf34f104d53b53e27b6f891079c71aecfb271d830d422f7a50adf6ce2bb2e",
       "size": 115446,
       "description": "",
@@ -15,27 +15,17 @@
       "id": "com.osman.webtvplayer",
       "title": "ManOs Player",
       "version": "1.2.1",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/e621734ae64c1a479ad87f754b3106e4eb717b2b/ManOs-Player.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/11c0e43160841f1cfcf5fe743afe8af09ebe4263/ManOs-Player.ipk",
       "sha256": "abb9b84814a1d8ff75ab5d7ac304cbf8e3903cda4551eb8d2ea6ce92de00180c",
       "size": 943232,
       "description": "M3U listeleriyle çalışan Türkçe IPTV oynatıcı",
       "changelog": ""
     },
     {
-      "id": "com.user.coneplayer",
-      "title": "ManOs TV",
-      "version": "1.0.2",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/e621734ae64c1a479ad87f754b3106e4eb717b2b/ManOs-tv.ipk",
-      "sha256": "3d53e5c7d659f8b4503cccaa5b70e589b7b144e97484f35c3063fa44b393143d",
-      "size": 15768,
-      "description": "",
-      "changelog": ""
-    },
-    {
       "id": "com.osman.manostube",
       "title": "ManOsTube",
       "version": "0.5.3",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/e621734ae64c1a479ad87f754b3106e4eb717b2b/ManOs-Youtube.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/11c0e43160841f1cfcf5fe743afe8af09ebe4263/ManOs-Youtube.ipk",
       "sha256": "f26faa49b657572a97293a4c59f91c637492580be91873de7891cbbf3c5e3603",
       "size": 669934,
       "description": "",
