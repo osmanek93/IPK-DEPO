@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T17:28:06.436972Z",
+  "updated": "2026-12-25T20:48:52.923643Z",
   "apps": [
     {
       "id": "com.iptvnator.tv.prototype",
       "title": "IPTVnator TV",
       "version": "0.1.25",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/fb0bba47c530e12b20fab8f08b897f6259c5330c/com.iptvnator.tv.prototype_0.1.25_all.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/0ff51ffe2189b38ce99141321190bf738986d3eb/com.iptvnator.tv.prototype_0.1.25_all.ipk",
       "sha256": "e5dbf34f104d53b53e27b6f891079c71aecfb271d830d422f7a50adf6ce2bb2e",
       "size": 115446,
       "description": "",
@@ -15,27 +15,17 @@
       "id": "com.osman.manosiptv",
       "title": "ManOs IPTV",
       "version": "1.0.1",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/fb0bba47c530e12b20fab8f08b897f6259c5330c/ManOSIptv_1.0.1_duzeltilmis.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/0ff51ffe2189b38ce99141321190bf738986d3eb/ManOSIptv_1.0.1_duzeltilmis.ipk",
       "sha256": "a3a5dba6cd1ef1ad5f8ceae3e7619f3c9e2fa5cbf0d2f8609cb9147c6beb095f",
       "size": 1023968,
       "description": "M3U, Xtream Codes ve Jellyfin destekli Türkçe IPTV oynatıcı",
       "changelog": ""
     },
     {
-      "id": "com.osman.webtvplayer",
-      "title": "ManOs Player",
-      "version": "1.2.1",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/fb0bba47c530e12b20fab8f08b897f6259c5330c/ManOs-Player.ipk",
-      "sha256": "abb9b84814a1d8ff75ab5d7ac304cbf8e3903cda4551eb8d2ea6ce92de00180c",
-      "size": 943232,
-      "description": "M3U listeleriyle çalışan Türkçe IPTV oynatıcı",
-      "changelog": ""
-    },
-    {
       "id": "com.osman.manostube",
       "title": "ManOsTube",
       "version": "1.0.1",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/fb0bba47c530e12b20fab8f08b897f6259c5330c/ManOSTube_1.0.1_v2.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/0ff51ffe2189b38ce99141321190bf738986d3eb/ManOSTube_1.0.1_v2.ipk",
       "sha256": "586f34e55feb4b5527e9c413814da9c9321ddd2e0f50c2c625f0cd1fd4571433",
       "size": 821480,
       "description": "",
