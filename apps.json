@@ -1,31 +1,21 @@
 {
-  "updated": "2026-12-29T16:01:11.525021Z",
+  "updated": "2026-12-30T17:22:06.490670Z",
   "apps": [
     {
       "id": "com.iptvnator.tv.prototype",
       "title": "IPTVnator TV",
       "version": "0.1.25",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/824e8b619c82b03e1b78249d5c5c88c4122aa4fb/com.iptvnator.tv.prototype_0.1.25_all.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/5bafcd2d223589ccd6d0c454f658cec4159ed4a7/com.iptvnator.tv.prototype_0.1.25_all.ipk",
       "sha256": "e5dbf34f104d53b53e27b6f891079c71aecfb271d830d422f7a50adf6ce2bb2e",
       "size": 115446,
       "description": "",
       "changelog": ""
     },
     {
-      "id": "space.nuvio.webos",
-      "title": "ManOs Flix",
-      "version": "1.8.7",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/824e8b619c82b03e1b78249d5c5c88c4122aa4fb/Manos%20Flix.ipk",
-      "sha256": "b160105544e1f0e86ceaa0184df317d3207d987b95337fafd9be82b5ee155e77",
-      "size": 14739566,
-      "description": "Bring your sources together in one TV library.",
-      "changelog": ""
-    },
-    {
       "id": "com.osman.manosiptv",
       "title": "ManOs IPTV",
       "version": "1.0.3",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/824e8b619c82b03e1b78249d5c5c88c4122aa4fb/Manos%20IPTV.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/5bafcd2d223589ccd6d0c454f658cec4159ed4a7/Manos%20IPTV.ipk",
       "sha256": "c90eb37aa946c5f4874632ae2dd119a585e6834aecf06e4ca40640e9295d59a0",
       "size": 1042942,
       "description": "M3U, Xtream Codes ve Jellyfin destekli Türkçe IPTV oynatıcı",
@@ -35,9 +25,29 @@
       "id": "com.osman.manostube",
       "title": "ManOsTube",
       "version": "1.0.1",
-      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/824e8b619c82b03e1b78249d5c5c88c4122aa4fb/ManOSTube_1.0.1_v2.ipk",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/5bafcd2d223589ccd6d0c454f658cec4159ed4a7/ManOSTube_1.0.1_v2.ipk",
       "sha256": "586f34e55feb4b5527e9c413814da9c9321ddd2e0f50c2c625f0cd1fd4571433",
       "size": 821480,
+      "description": "",
+      "changelog": ""
+    },
+    {
+      "id": "space.nuvio.webos",
+      "title": "Nuvio",
+      "version": "1.9.6",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/5bafcd2d223589ccd6d0c454f658cec4159ed4a7/NuvioTV-webOS-1.9.6.ipk",
+      "sha256": "24463c07f64a0eb80db8f5fab8059b44b7d891bb47af279ab27daaf7eaef275d",
+      "size": 18308184,
+      "description": "Bring your sources together in one TV library.",
+      "changelog": ""
+    },
+    {
+      "id": "net.vizyona.tv",
+      "title": "Vizyona",
+      "version": "1.0.6",
+      "ipk": "https://raw.githubusercontent.com/osmanek93/IPK-DEPO/5bafcd2d223589ccd6d0c454f658cec4159ed4a7/vizyona.ipk",
+      "sha256": "18be27bfa528850f677212dfb18dd9b74a494b04c0cf091572efc20fb1c0c6c6",
+      "size": 594338,
       "description": "",
       "changelog": ""
     }
